@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopEase | Product Catalog &amp; Cart</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="#" class="logo">🛍️ ShopEase</a>
+      <button id="cart-toggle" class="cart-toggle" aria-label="Open shopping cart">
+        🛒 <span id="cart-badge" class="cart-badge">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Controls: search, category, sort -->
+    <section class="controls">
+      <input type="search" id="search-input" placeholder="Search products..." />
+      <select id="sort-select" aria-label="Sort products">
+        <option value="default">Sort: Default</option>
+        <option value="price-asc">Price: Low to High</option>
+        <option value="price-desc">Price: High to Low</option>
+        <option value="rating">Top Rated</option>
+      </select>
+    </section>
+
+    <nav class="categories" id="category-buttons">
+      <button class="cat-btn active" data-category="all">All</button>
+      <button class="cat-btn" data-category="electronics">Electronics</button>
+      <button class="cat-btn" data-category="jewelry">Jewelry</button>
+      <button class="cat-btn" data-category="clothing">Clothing</button>
+    </nav>
+
+    <p id="status" class="status"></p>
+    <section id="product-grid" class="product-grid"></section>
+  </main>
+
+  <!-- Overlay + Cart drawer -->
+  <div id="overlay" class="overlay"></div>
+  <aside id="cart-drawer" class="cart-drawer" aria-label="Shopping cart">
+    <div class="drawer-header">
+      <h2>Your Cart</h2>
+      <button id="cart-close" class="icon-btn" aria-label="Close cart">✕</button>
+    </div>
+
+    <div id="cart-items" class="cart-items"></div>
+
+    <div class="drawer-footer">
+      <div class="summary-row"><span>Subtotal</span><span id="subtotal">$0.00</span></div>
+      <div class="summary-row"><span>Tax (10%)</span><span id="tax">$0.00</span></div>
+      <div class="summary-row"><span>Shipping</span><span id="shipping">$0.00</span></div>
+      <div class="summary-row total"><span>Total</span><span id="total">$0.00</span></div>
+      <p class="hint">Free shipping on orders over $100.</p>
+      <button id="checkout-btn" class="primary-btn">Checkout</button>
+      <button id="clear-cart-btn" class="link-btn">Clear cart</button>
+    </div>
+  </aside>
+
+  <!-- Checkout modal -->
+  <div id="modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <div id="checkout-view">
+        <h2>Checkout</h2>
+        <p id="modal-total" class="modal-total"></p>
+        <form id="checkout-form">
+          <input type="text" id="name-input" placeholder="Full name" required />
+          <input type="email" id="email-input" placeholder="Email address" required />
+          <input type="text" id="address-input" placeholder="Shipping address" required />
+          <button type="submit" class="primary-btn">Place Order</button>
+          <button type="button" id="modal-cancel" class="link-btn">Cancel</button>
+        </form>
+      </div>
+
+      <div id="confirm-view" class="hidden">
+        <div class="check">✅</div>
+        <h2>Order Confirmed!</h2>
+        <p id="confirm-text"></p>
+        <p class="hint">This is a simulated checkout. No payment was taken.</p>
+        <button id="confirm-close" class="primary-btn">Continue Shopping</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
