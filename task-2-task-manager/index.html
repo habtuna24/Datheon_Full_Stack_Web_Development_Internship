@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>Task Manager</h1>
+
+    <!-- Add task form -->
+    <form id="task-form" class="task-form">
+      <input type="text" id="task-input" placeholder="What do you need to do?" required />
+      <select id="category-select">
+        <option value="Work">Work</option>
+        <option value="Personal">Personal</option>
+        <option value="Study">Study</option>
+      </select>
+      <input type="date" id="due-input" />
+      <button type="submit">Add</button>
+    </form>
+
+    <!-- Search and filters -->
+    <input type="search" id="search-input" placeholder="Search tasks..." />
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="active">Active</button>
+      <button class="filter-btn" data-filter="completed">Completed</button>
+    </div>
+
+    <ul id="task-list" class="task-list"></ul>
+    <p id="empty-message" class="empty hidden">No tasks here yet.</p>
+    <p id="counter" class="counter"></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
