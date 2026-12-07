@@ -24,22 +24,22 @@ This repository holds the projects I built for the **Datheon Full Stack Web Deve
 ### 1️⃣ Personal Developer Portfolio
 > A responsive personal website presenting my skills, projects, education and contact details.
 
-- 📂 [Source code](./task-1-portfolio)
-- 🌐 [Live demo](https://habtuna24.github.io/portfolio)
+- 📂 [Source code]([task-1-Portfolio](https://github.com/habtuna24/Datheon_Full_Stack_Web_Development_Internship/tree/main/task-1-portfolio))
+- 🌐 [Live demo]([Task-manager](https://habtuna24.github.io/Datheon_Full_Stack_Web_Development_Internship/task-1-portfolio/))
 
 ### 2️⃣ Task Manager (CRUD + localStorage)
 > A productivity app to create, edit, complete, filter, search and reorder tasks, with data saved in the browser.
 
 - ✨ Categories, due dates, overdue highlighting, drag and drop
-- 📂 [Source code](./task-2-task-manager)
-- 🌐 [Live demo](https://habtuna24.github.io/Task-manager/)
+- 📂 [Source code]([task-2-task-manager](https://github.com/habtuna24/Datheon_Full_Stack_Web_Development_Internship/tree/main/task-2-task-manager))
+- 🌐 [Live demo]([Task-manager](https://habtuna24.github.io/Datheon_Full_Stack_Web_Development_Internship/task-2-task-manager/))
 
 ### 4️⃣ ShopEase: Product Catalog & Shopping Cart
 > An e-commerce storefront using live data from FakeStoreAPI, with a slide-out cart and simulated checkout.
 
 - ✨ Category filters, search, sorting, quantity controls, tax and shipping calculation
-- 📂 [Source code](./task-4-shopping-cart)
-- 🌐 [Live demo](https://habtuna24.github.io/shopping-cart/)
+- 📂 [Source code]([task-4-shopping-cart](https://github.com/habtuna24/Datheon_Full_Stack_Web_Development_Internship/tree/main/task-4-shopping-cart))
+- 🌐 [Live demo]([Task-manager](https://habtuna24.github.io/Datheon_Full_Stack_Web_Development_Internship/task-4-shopping-cart/))
 
 ## 🛠️ Skills Demonstrated
 
