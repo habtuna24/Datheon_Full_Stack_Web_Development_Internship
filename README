@@ -1,1 +1,25 @@
-temp
+# Datheon Full Stack Web Development Internship
+
+**Intern:** Habtamu Teklehaymanot ([@habtuna24](https://github.com/habtuna24))
+
+This repository contains my completed projects for the Datheon Full Stack Web Development Internship. Each project is in its own folder, with its own README.
+
+| Task | Project | Tech | Live Demo |
+| --- | --- | --- | --- |
+| 1 | [Personal Developer Portfolio](./task-1-portfolio) | HTML, CSS, JavaScript | https://habtuna24.github.io/portfolio |
+| 2 | [Task Manager (CRUD + localStorage)](./task-2-task-manager) | HTML, CSS, JavaScript | https://habtuna24.github.io/Task-manager/ |
+| 4 | [ShopEase: Product Catalog & Shopping Cart](./task-4-shopping-cart) | HTML, CSS, JavaScript, FakeStoreAPI | https://habtuna24.github.io/shopping-cart/ |
+
+## Repository Structure
+
+```
+Datheon_Full_Stack_Web_Development_Internship/
+├── README.md
+├── task-1-portfolio/
+├── task-2-task-manager/
+└── task-4-shopping-cart/
+```
+
+## How to Run
+
+Every project is plain HTML, CSS and JavaScript. Open the `index.html` file inside any task folder in a browser. No installation is needed.
